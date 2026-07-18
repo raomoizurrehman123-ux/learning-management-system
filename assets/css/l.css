@@ -1,0 +1,163 @@
+/* ==========================
+   GENERAL STYLES
+========================== */
+body {
+    background: #0f172a;
+    color: #e5e7eb;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+a { text-decoration: none; }
+h3 { color: #ffffff; font-weight: 600; }
+h4 { color: #38bdf8; font-weight: 600; }
+h5 { color: #38bdf8; font-weight: 500; }
+
+/* ==========================
+   NAVBAR
+========================== */
+.navbar {
+    background: hsl(263, 70%, 50%);
+}
+.navbar .nav-link {
+    color: #fff !important;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.navbar .nav-link.active {
+    border-bottom: 2px solid #fff;
+    padding-bottom: 0.2rem;
+}
+.navbar .nav-link:hover { opacity: 0.85; }
+
+/* ==========================
+   BUTTONS
+========================== */
+.btn {
+    font-weight: 500;
+    transition: 0.3s;
+}
+.btn:hover { transform: translateY(-2px); }
+
+.btn-logout {
+    background: #fff;
+    color: #6d28d9;
+    border-radius: 50px;
+}
+.btn-logout:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg,#6d28d9,#8b5cf6);
+    border: none;
+}
+.btn-primary:hover {
+    box-shadow: 0 5px 15px rgba(139,92,246,.3);
+}
+
+.btn-success {
+    background: linear-gradient(135deg,#16a34a,#22c55e);
+    border: none;
+}
+.btn-success:hover {
+    box-shadow: 0 5px 15px rgba(34,197,94,.3);
+}
+
+.btn-warning {
+    background: linear-gradient(135deg,#f59e0b,#fbbf24);
+    border: none;
+}
+.btn-warning:hover {
+    box-shadow: 0 5px 15px rgba(251,191,36,.3);
+}
+
+.btn-info {
+    background: linear-gradient(135deg,#0ea5e9,#38bdf8);
+    border: none;
+}
+.btn-info:hover {
+    box-shadow: 0 5px 15px rgba(14,165,233,.3);
+}
+
+.btn-outline-primary {
+    border-color: #0ea5e9;
+    color: #0ea5e9;
+}
+.btn-outline-primary:hover {
+    background: #0ea5e9;
+    color: #fff;
+}
+
+/* ==========================
+   CARDS
+========================== */
+.card {
+    background: #12172a;
+    border-radius: 1rem;
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.5);
+    transition: 0.35s;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 50px rgba(251,191,36,.35);
+}
+
+/* KPI card gradients */
+.bg-courses { background: linear-gradient(135deg,#6d28d9,#8b5cf6); color: #fff; }
+.bg-materials { background: linear-gradient(135deg,#16a34a,#22c55e); color: #fff; }
+.bg-notifications { background: linear-gradient(135deg,#7c3aed,#a78bfa); color: #fff; }
+
+/* ==========================
+   TABLES
+========================== */
+.table-dark {
+    background: #12172a;
+    color: #ffffff;
+}
+.table-dark th,
+.table-dark td { border-color: rgba(255,255,255,.06); }
+.table-hover tbody tr:hover { background: rgba(251,191,36,.15); }
+
+/* ==========================
+   ALERTS
+========================== */
+.alert-success { background: #16a34a; color: #fff; border: none; }
+.alert-info { background: #3b82f6; color: #fff; border: none; }
+.alert-warning { background: #f59e0b; color: #fff; border: none; }
+
+/* ==========================
+   FOOTER
+========================== */
+.footer {
+    background: #1e293b;
+    color: #cbd5e1;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+/* ==========================
+   CHARTS
+========================== */
+.chart-box {
+    width: 100%;
+    height: 400px;           /* sets container height */
+    margin: 0 auto;
+    background: #12172a;
+    border-radius: 1rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,.5);
+    overflow: hidden;
+}
+
+.chart-box canvas {
+    width: 100% !important;  /* canvas fills container width */
+    height: 100% !important; /* canvas fills container height */
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+@media (max-width: 768px) {
+    .card { margin-bottom: 1rem; }
+    .chart-box { max-width: 100%; height: 300px; }
+}

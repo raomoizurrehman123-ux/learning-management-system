@@ -1,0 +1,264 @@
+/* ==========================================
+   DARK DASHBOARD CSS - OPTIMIZED
+========================================== */
+
+/* ===== VARIABLES ===== */
+:root {
+    --color-bg: #0f172a;
+    --color-bg-gradient: radial-gradient(circle at top,#1b1f3b,#0b0f1a);
+    --color-text: #e5e7eb;
+    --color-text-light: #cbd5e1;
+    --color-primary: #6d28d9;
+    --color-primary-hover: #7c3aed;
+    --color-primary-gradient: linear-gradient(135deg,#6d28d9,#8b5cf6);
+    --color-primary-gradient-hover: linear-gradient(135deg,#7c3aed,#a78bfa);
+    --color-secondary-gradient: linear-gradient(135deg,#4c1d95,#6d28d9);
+    --color-card-bg: #12172a;
+    --color-card-border: rgba(255,255,255,.06);
+    --color-card-shadow: rgba(0,0,0,.6);
+    --color-card-shadow-hover: rgba(139,92,246,.35);
+    --color-input-bg: #0f172a;
+    --color-input-border: rgba(88, 79, 134, 0.08);
+    --color-input-focus: rgba(139,92,246,.25);
+    --color-badge-gradient: linear-gradient(135deg,#7c3aed,#a78bfa);
+    --color-footer-bg: #1e293b;
+    --color-footer-text: #cbd5e1;
+}
+
+/* ===== GLOBAL ===== */
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--color-bg-gradient);
+    color: var(--color-text);
+    display: flex;
+    flex-direction: column;
+}
+
+.container-fluid {
+    flex: 1 0 auto;
+}
+
+/* ==========================================
+   NAVBAR
+========================================== */
+.navbar {
+    background: var(--color-secondary-gradient);
+    box-shadow: 0 10px 30px rgba(0,0,0,.7);
+}
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: .5px;
+    font-size: 1.25rem;
+    color: #fff;
+}
+.nav-link {
+    color: #fff !important;
+    font-weight: 500;
+    position: relative;
+}
+.nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: #fff;
+    border-radius: 3px;
+}
+.nav-link:hover {
+    color: #e0d7ff !important;
+}
+
+/* Responsive Navbar Toggle */
+.navbar-toggler {
+    border: none;
+}
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba%28255,255,255,1%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* Logout Button */
+.btn-logout {
+    background: linear-gradient(135deg,#7c3aed,#9333ea);
+    border-radius: 50px;
+    color: #fff;
+    font-weight: 500;
+    transition: all 0.3s ease-in-out;
+}
+.btn-logout:hover {
+    background: linear-gradient(135deg,#9333ea,#7c3aed);
+    transform: translateY(-1px);
+    box-shadow: 0 0 20px rgba(139,92,246,.6);
+}
+
+/* ==========================================
+   CARDS
+========================================== */
+.card, .dark-card {
+    background: var(--color-card-bg);
+    border: 1px solid var(--color-card-border);
+    border-radius: 1rem;
+    box-shadow: 0 15px 45px var(--color-card-shadow);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+.card:hover, .dark-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 25px 70px var(--color-card-shadow-hover);
+}
+.card-header {
+    background: transparent;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+    color: #c4b5fd;
+    font-weight: 600;
+}
+
+/* ==========================================
+   KPI CARDS
+========================================== */
+.kpi {
+    position: relative;
+    overflow: hidden;
+}
+.kpi h2 {
+    font-weight: 800;
+}
+.kpi p {
+    margin: 0;
+    opacity: .85;
+}
+.kpi i {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    font-size: 3rem;
+    opacity: .25;
+}
+
+/* Background Gradients */
+.bg-violet  { background: linear-gradient(135deg,#6d28d9,#8b5cf6); }
+.bg-indigo  { background: linear-gradient(135deg,#4338ca,#6366f1); }
+.bg-purple  { background: linear-gradient(135deg,#7c3aed,#a78bfa); }
+.bg-magenta { background: linear-gradient(135deg,#9333ea,#c084fc); }
+
+/* ==========================================
+   FORM FIELDS
+========================================== */
+.form-control, .form-select {
+    background: var(--color-input-bg);
+    border: 1px solid var(--color-input-border);
+    color: var(--color-text);
+    transition: all 0.3s ease-in-out;
+}
+.form-control:focus, .form-select:focus {
+    border-color: var(--color-primary-hover);
+    box-shadow: 0 0 0 .15rem var(--color-input-focus);
+    color: #806dc7;
+}
+
+/* ==========================================
+   TABLES
+========================================== */
+.table-dark {
+    background: rgba(15,23,42,0.85);
+}
+.table-dark th, .table-dark td {
+    border-color: rgba(255,255,255,0.1);
+}
+.table-hover tbody tr:hover {
+    background: rgba(139,92,246,.15);
+}
+
+/* ==========================================
+   BUTTONS
+========================================== */
+.btn-primary {
+    background: var(--color-primary-gradient);
+    border: none;
+    font-weight: 600;
+    transition: all 0.3s ease-in-out;
+}
+.btn-primary:hover {
+    background: var(--color-primary-gradient-hover);
+}
+
+.btn-add {
+    background: #6366f1;
+    color: #fff;
+    font-weight: 600;
+}
+.btn-add:hover {
+    background: #4f46e5;
+}
+
+.btn-success {
+    background: linear-gradient(135deg,#16a34a,#22c55e);
+    border: none;
+}
+.btn-success:hover {
+    background: linear-gradient(135deg,#22c55e,#16a34a);
+}
+
+.btn-danger {
+    background: linear-gradient(135deg,#dc2626,#ef4444);
+    border: none;
+}
+.btn-danger:hover {
+    background: linear-gradient(135deg,#ef4444,#dc2626);
+}
+
+.btn-warning {
+    background: linear-gradient(135deg,#facc15,#eab308);
+    border: none;
+    color: #000;
+}
+.btn-warning:hover {
+    background: linear-gradient(135deg,#eab308,#facc15);
+}
+
+/* ==========================================
+   BADGES
+========================================== */
+.badge-role {
+    background: var(--color-badge-gradient);
+    padding: .4rem .7rem;
+    border-radius: 20px;
+    font-weight: 500;
+    color: #fff;
+}
+
+/* ==========================================
+   CHARTS
+========================================== */
+.chart-box {
+    height: 300px;
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+.footer {
+    background: var(--color-footer-bg);
+    color: var(--color-footer-text);
+    padding: 1rem 0;
+    text-align: center;
+}
+
+/* ==========================================
+   RESPONSIVE TWEAKS
+========================================== */
+@media (max-width: 768px) {
+    .kpi i {
+        font-size: 2rem;
+        right: 10px;
+        bottom: 10px;
+    }
+    .card, .dark-card {
+        margin-bottom: 1.5rem;
+    }
+}

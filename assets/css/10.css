@@ -1,0 +1,107 @@
+         /* ===== FULL PAGE BACKGROUND LOGIN ===== */
+        body.login-page {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            background: radial-gradient(circle at top, rgba(27,31,59,0.85), rgba(11,15,26,0.85)),
+                        url('../images/logo.png') no-repeat center center;
+            background-size: cover;
+            background-attachment: fixed;
+            color: #e5e7eb;
+        }
+        /* ===== LOGIN CARD POSITION ===== */
+        .login-wrapper {
+            flex: 1 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end; /* move card to the right */
+            position: relative;
+            z-index: 1;
+            padding: 2rem;
+            padding-right: 5rem; /* spacing from right edge */
+        }
+
+        /* Glass Login Card */
+        .glass-login {
+            background: rgba(15,23,42,0.9);
+            backdrop-filter: blur(15px);
+            border-radius: 1rem;
+            padding: 2.5rem;
+            max-width: 400px;
+            width: 100%;
+            box-shadow: 0 15px 45px rgba(0,0,0,.6);
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+        }
+        .glass-login:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 25px 70px rgba(139,92,246,.35);
+        }
+
+        .brand-title {
+            color: #c4b5fd;
+            font-weight: 700;
+        }
+
+        .text-muted {
+            color: rgba(229,231,235,.75) !important;
+        }
+
+        /* Input Fields */
+        .form-control {
+            background: #0f172a;
+            border: 1px solid rgba(255,255,255,.08);
+            color: #e5e7eb;
+            transition: all 0.3s ease-in-out;
+        }
+        .form-control:focus {
+            border-color: #8b5cf6;
+            box-shadow: 0 0 0 .15rem rgba(139,92,246,.25);
+            color: #fff;
+        }
+
+        /* Buttons */
+        .btn-primary {
+            background: linear-gradient(135deg,#6d28d9,#8b5cf6);
+            border: none;
+            font-weight: 600;
+            transition: all 0.3s ease-in-out;
+        }
+        .btn-primary:hover {
+            background: linear-gradient(135deg,#7c3aed,#a78bfa);
+        }
+
+        /* Navbar */
+        .navbar {
+            background: linear-gradient(135deg,#4c1d95,#6d28d9);
+            box-shadow: 0 10px 30px rgba(0,0,0,.7);
+        }
+        .navbar-brand {
+            color: #fff !important;
+        }
+        .nav-link {
+            color: #ede9fe !important;
+        }
+        .nav-link.active, .nav-link:hover {
+            color: #fff !important;
+        }
+
+        /* Footer */
+        .footer {
+            background: #1e293b;
+            color: #cbd5e1;
+            padding: 1rem 0;
+            text-align: center;
+        }
+
+        /* Responsive tweaks */
+        @media (max-width: 992px) {
+            .login-wrapper {
+                justify-content: center; /* center on mobile */
+                padding-right: 2rem;
+            }
+            .glass-login {
+                margin: 2rem;
+            }
+        }
